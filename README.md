@@ -71,7 +71,9 @@ svg-to-png/
 - **`skills/SKILL.md`**: Contains the skill definition, prompts, and usage instructions for the AI.
 - **`skills/scripts/`**: Contains the executable logic.
 
-To install this into your AI agent's skill library, copy the entire repository to your skills directory.
+To install this into your AI agent's skill library, copy the skills folder to your skills directory(`.claude/skills`, or `~/.claude/skills`)
+
+Or you can use the following commands in Claude Code:
 
 ```bash
 /plugin marketplace add luosky/svg-to-png
