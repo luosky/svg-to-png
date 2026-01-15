@@ -1,0 +1,20 @@
+{
+  "name": "svg-to-png",
+  "version": "1.0.0",
+  "description": "SVG to PNG conversion skill using rsvg-convert or Playwright.",
+  "owner": {
+    "name": "Luosky",
+    "url": "https://github.com/luosky"
+  },
+  "plugins": [
+    {
+      "name": "svg-to-png",
+      "description": "SVG to PNG conversion skill using rsvg-convert or Playwright.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills"
+      ]
+    }
+  ]
+}

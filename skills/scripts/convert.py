@@ -95,7 +95,7 @@ def convert_with_playwright(svg_path, output_path, scale=1.0, width=None, height
             page.set_content(html_content)
 
             # Get SVG dimensions using JS logic to handle viewBox vs width/height attributes
-            dimensions = page.evaluate("""() => {
+            dimensions = page.evaluate(r"""() => {
                 const svg = document.querySelector('svg');
                 if (!svg) return { width: 800, height: 600 };
 

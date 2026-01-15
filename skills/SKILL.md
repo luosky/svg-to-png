@@ -35,7 +35,7 @@ High-performance, high-fidelity SVG to PNG conversion tool powered by `rsvg-conv
 
 ```bash
 # Basic conversion (1:1 scale)
-python3 .agent/skills/svg-to-png/scripts/convert.py input.svg
+python3 skills/scripts/convert.py input.svg
 ```
 
 ### 2. High-Fidelity Conversion (Playwright)
@@ -43,21 +43,21 @@ python3 .agent/skills/svg-to-png/scripts/convert.py input.svg
 Use this if Emojis are missing or layout looks wrong.
 
 ```bash
-python3 .agent/skills/svg-to-png/scripts/convert.py input.svg --engine playwright
+python3 skills/scripts/convert.py input.svg --engine playwright
 ```
 
 ### 3. Batch Convert Directory
 
 ```bash
 # Convert all SVGs in a folder
-python3 .agent/skills/svg-to-png/scripts/convert.py ./assets -o ./assets/pngs
+python3 skills/scripts/convert.py ./assets -o ./assets/pngs
 ```
 
 ### 4. High Resolution / Scaling
 
 ```bash
 # 2x scale (Retina)
-python3 .agent/skills/svg-to-png/scripts/convert.py icon.svg --scale 2.0
+python3 skills/scripts/convert.py icon.svg --scale 2.0
 ```
 
 ## Parameters

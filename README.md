@@ -22,7 +22,7 @@ A high-fidelity SVG to PNG converter designed as a Claude/OpenCode skill. It sup
    ```
 
 2. **Install Dependencies**:
-   
+
    **Python Requirements**:
    ```bash
    pip install -r requirements.txt
@@ -39,26 +39,39 @@ You can use the script directly from the command line:
 
 ```bash
 # Basic conversion
-python3 scripts/convert.py input.svg
+python3 skills/scripts/convert.py input.svg
 
 # High-fidelity mode (fixes Emoji/font issues)
-python3 scripts/convert.py input.svg --engine playwright
+python3 skills/scripts/convert.py input.svg --engine playwright
 
 # Batch convert a folder
-python3 scripts/convert.py ./assets -o ./output
+python3 skills/scripts/convert.py ./assets -o ./output
 
 # Generate 2x Retina images
-python3 scripts/convert.py icon.svg --scale 2.0
+python3 skills/scripts/convert.py icon.svg --scale 2.0
 ```
 
 ## Integration as a Skill
 
 This repository is structured to be used as an OpenCode/Claude Skill.
 
-- **`SKILL.md`**: Contains the skill definition, prompts, and usage instructions for the AI.
-- **`scripts/`**: Contains the executable logic.
+```
+svg-to-png/
+├── .claude-plugin/     # Claude plugin 配置
+│   ├── marketplace.json
+│   └── plugin.json
+├── skills/             # 技能定义与脚本
+│   ├── SKILL.md        # 技能说明文档
+│   └── scripts/
+│       └── convert.py  # 转换脚本
+├── README.md
+└── requirements.txt
+```
 
-To install this into your AI agent's skill library, copy the folder to your skills directory (e.g., `.opencode/skills/svg-to-png`).
+- **`skills/SKILL.md`**: Contains the skill definition, prompts, and usage instructions for the AI.
+- **`skills/scripts/`**: Contains the executable logic.
+
+To install this into your AI agent's skill library, copy the entire repository to your skills directory.
 
 ## License
 
