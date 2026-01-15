@@ -73,6 +73,11 @@ svg-to-png/
 
 To install this into your AI agent's skill library, copy the entire repository to your skills directory.
 
+```bash
+/plugin marketplace add luosky/svg-to-png
+/plugin install svg-to-png@svg-to-png
+```
+
 ## License
 
 MIT

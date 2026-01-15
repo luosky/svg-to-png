@@ -11,10 +11,7 @@
       "name": "svg-to-png",
       "description": "SVG to PNG conversion skill using rsvg-convert or Playwright.",
       "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/svg-to-png"
-      ]
+      "strict": false
     }
   ]
 }
