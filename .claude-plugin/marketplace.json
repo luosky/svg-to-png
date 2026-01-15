@@ -13,7 +13,7 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills"
+        "./skills/svg-to-png"
       ]
     }
   ]
